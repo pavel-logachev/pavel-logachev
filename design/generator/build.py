@@ -443,20 +443,84 @@ def collage(z: float, flow: bool = False) -> str:
             f'<div class="vis" data-illus="1" style="zoom:{z};height:540px">{body}</div></div>')
 
 
-def particles(w: int, h: int, seed: int = 3) -> str:
-    """Поток частиц, как на первом экране сайта: несколько волн из steel-точек, плотнее к правому краю."""
-    rnd = random.Random(seed)
-    dots = []
-    for band in range(4):
-        base = h * (0.18 + 0.24 * band) + rnd.uniform(-12, 12)
-        amp, wave, phase = h * rnd.uniform(.07, .13), w * rnd.uniform(.5, .8), rnd.uniform(0, 6.28)
-        for _ in range(int(w * 0.22)):
-            x = w * rnd.random() ** 0.6
-            y = base + amp * math.sin(x / wave * 6.28 + phase) + rnd.gauss(0, h * 0.022)
-            op = (0.10 + 0.5 * rnd.random()) * (0.25 + 0.75 * x / w)
-            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rnd.uniform(.6, 1.7):.1f}" fill="#9fb6c8" opacity="{op:.2f}"/>')
-    return (f'<svg class="particles" width="{w}" height="{h}" viewBox="0 0 {w} {h}" data-illus="1">'
-            f'{"".join(dots)}</svg>')
+# Шкала суток с сайта logachev.net (web/site/sutki.js, события dayEvents в web/site/page.mjs): неподвижный кадр.
+# Заменила поток частиц 4 декабря 2026, когда частицы ушли с сайта.
+DAY_EVENTS = [
+    ((1.1, 2.2), 336, "take"), ((2.4, 5.2), 372, "ai"), ((7.3, 8.6), 300, "lead"), ((9, 11.2), 372, "ai"),
+    ((13, 15), 336, "take"), ((16, 17.3), 372, "ai"), ((19.2, 23.5), 300, "lead"),
+]
+TRACK = {"ai": "#c3f451", "take": "#5ee7ff", "lead": "#a78bfa"}
+
+
+def _pt(h: float, r: float) -> tuple[float, float]:
+    a = h / 24 * math.tau - math.pi / 2
+    return math.cos(a) * r, math.sin(a) * r
+
+
+def _arc(a: float, b: float, r: float) -> str:
+    (x1, y1), (x2, y2) = _pt(a, r), _pt(b, r)
+    return f"M{x1:.1f} {y1:.1f}A{r} {r} 0 {1 if b - a > 12 else 0} 1 {x2:.1f} {y2:.1f}"
+
+
+def _glow_mask() -> str:
+    """Та же маска подсветки делений, что на сайте: короткий хвост впереди маркера, длинный позади."""
+    def g(a: float) -> float:
+        d = a / 15
+        return math.exp(-((d / .35) ** 2)) if d >= 0 else math.exp(-((d / 1.6) ** 2))
+    st = [f"rgba(0,0,0,{g(a):.3f}) {a}deg" for a in range(0, 13)] + ["rgba(0,0,0,0) 300deg"]
+    st += [f"rgba(0,0,0,{g(a):.3f}) {360 + a}deg" for a in range(-60, 1, 2)]
+    return f"conic-gradient({','.join(st)})"
+
+
+def daydial(w: int, h: int, left: float, top: float, size: float, hour: float = 4.1, track: str = "ai",
+            rot: float = -45, mask: str = "") -> str:
+    """Шкала суток на фоне картинки: size - диаметр, left/top - левый верхний угол квадрата шкалы до поворота,
+    hour - час под маркером (подсвечена дорожка события), rot - поворот всей шкалы (маркер смотрит внутрь кадра)."""
+    cur = next((e for e in DAY_EVENTS if e[0][0] <= hour <= e[0][1]), None)
+    color = TRACK[cur[2] if cur else track]
+    turn = f'transform="rotate({-hour * 15:.2f})"'
+    vb = 'viewBox="-500 -500 1000 1000" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"'
+    ticks, hot, num, hnum = [], [], [], []
+    for i in range(240):
+        t, big, mid = i / 10, i % 10 == 0, i % 5 == 0
+        (a, b), (c, d) = _pt(t, 490), _pt(t, 452 if big else 468 if mid else 478)
+        p = f'x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{d:.1f}"'
+        ticks.append(f'<line {p} stroke-width="{2 if big else 1}" opacity="{.8 if big else .4 if mid else .28}"/>')
+        hot.append((p, big))
+    for t in range(0, 24, 2):
+        a, b = _pt(t, 424)
+        at = f'x="{a:.1f}" y="{b:.1f}" transform="rotate({t * 15} {a:.1f} {b:.1f})"'
+        num.append(f'<text {at} fill="rgba(233,238,242,.7)">{t:02d}</text>')
+        hnum.append(f'<text {at} fill="currentColor" font-weight="600">{t:02d}</text>')
+    arcs = []
+    for (a, b), r, tr in DAY_EVENTS:
+        on = cur is not None and (a, b) == cur[0]
+        if on:
+            arcs.append(f'<path d="{_arc(a, b, r)}" stroke="{TRACK[tr]}" stroke-width="34" stroke-linecap="round" fill="none" '
+                        f'opacity=".85" filter="url(#dgA)"/>')
+        op = 1 if on else .3 if tr == track else .08
+        arcs.append(f'<path d="{_arc(a, b, r)}" stroke="{TRACK[tr]}" stroke-width="24" stroke-linecap="round" fill="none" opacity="{op}"/>')
+    font = 'font-family="Onest" font-size="16" font-weight="500" text-anchor="middle" dominant-baseline="middle"'
+    base = (f'<svg {vb}><defs><filter id="dgA" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs>'
+            f'<g {turn}><circle r="498" fill="none" stroke="rgba(233,238,242,.2)" stroke-width="1.5"/>'
+            + "".join(f'<circle r="{r}" fill="none" stroke="rgba(233,238,242,.055)" stroke-width="24"/>' for r in (372, 336, 300))
+            + f'<g stroke="#e9eef2" stroke-linecap="round">{"".join(ticks)}</g><g {font}>{"".join(num)}</g>{"".join(arcs)}</g></svg>')
+    gm = _glow_mask()
+    hl = (f'<div style="position:absolute;inset:0;color:{color};-webkit-mask-image:{gm};mask-image:{gm}"><svg {vb}>'
+          f'<defs><filter id="dgB" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g {turn}>'
+          f'<g stroke="currentColor" stroke-linecap="round" filter="url(#dgB)" opacity=".9">'
+          + "".join(f'<line {p} stroke-width="{6 if big else 4.5}"/>' for p, big in hot)
+          + '</g><g stroke="currentColor" stroke-linecap="round">'
+          + "".join(f'<line {p} stroke-width="{3 if big else 2}"/>' for p, big in hot)
+          + f'</g><g {font}>{"".join(hnum)}</g></g></svg></div>')
+    mk = f'<svg {vb}><path d="M0 -503 L-12 -528 L12 -528 Z" fill="{color}"/></svg>'
+    m = f"-webkit-mask-image:{mask};mask-image:{mask};" if mask else ""
+    # h=None - картинка без фиксированной высоты (мобильные): шкала привязана к нижнему краю, left/top - отступы справа и снизу
+    box = f"width:{w}px;height:{h}px;" if h else "right:0;bottom:0;"
+    pos = f"left:{left:.1f}px;top:{top:.1f}px;" if h else f"right:{left:.1f}px;bottom:{top:.1f}px;"
+    return (f'<div class="daydial" data-illus="1" style="position:absolute;left:0;top:0;{box}overflow:hidden;z-index:0;'
+            f'pointer-events:none;{m}"><div style="position:absolute;{pos}width:{size:.1f}px;'
+            f'height:{size:.1f}px;transform:rotate({rot}deg)">{base}{hl}{mk}</div></div>')
 
 
 def a_profile():
@@ -469,11 +533,11 @@ def a_profile():
     txt = f'<div class="txt" data-zone="txt"><h1 class="h title">{title}</h1><p class="sub">{sub}</p></div>'
     trust = '<div class="trust" data-zone="trust">' + "".join(
         f'<span class="chip"><span class="dot"></span>{e(x)}</span>' for x in b["trust"]) + "</div>"
-    add(d / "profile-banner.png", "f-pb", particles(1200, 440) + top + txt + trust + collage(0.56),
+    add(d / "profile-banner.png", "f-pb", daydial(1200, 440, 680, 150, 860, mask="radial-gradient(120% 120% at 100% 100%,#000 38%,rgba(0,0,0,.5) 52%,transparent 66%)") + top + txt + trust + collage(0.56),
         1200, 440, 2, DESK_CHECK, photo=True)
-    add(d / "profile-banner-mobile.png", "f-pbm", particles(720, 520, 5) + top + txt + trust + collage(0.9, flow=True),
+    add(d / "profile-banner-mobile.png", "f-pbm", daydial(720, None, -330, -300, 760, mask="radial-gradient(120% 120% at 100% 100%,#000 38%,rgba(0,0,0,.5) 52%,transparent 66%)") + top + txt + trust + collage(0.9, flow=True),
         720, None, 1.5, MOB_CHECK, photo=True)
-    add(d / "social-preview.png", "f-ps", particles(1280, 640, 7) + top + txt + trust + collage(0.74),
+    add(d / "social-preview.png", "f-ps", daydial(1280, 640, 780, 330, 900, mask="radial-gradient(120% 120% at 100% 100%,#000 38%,rgba(0,0,0,.5) 52%,transparent 66%)") + top + txt + trust + collage(0.74),
         1280, 640, 1, None, square=True)
     for repo in REPOS:
         c = T["profile"]["cards"][repo]
