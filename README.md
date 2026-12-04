@@ -26,7 +26,7 @@
 
 <a href="https://github.com/pavel-logachev/voice-input"><picture><source media="(max-width: 767px)" srcset="assets/card-voice-input-mobile.png"><img src="assets/card-voice-input.png" alt="Voice Input, приложение для Windows, выпущено: оверлей диктовки в трех состояниях - «Слушаю», «Распознаю», «Готово»."></picture></a>
 
-**[Voice Input](https://github.com/pavel-logachev/voice-input) – голосовой ввод в поля Windows.** Зажали клавишу, сказали фразу, отпустили, и текст появился у курсора. Распознавание через OpenAI по ключу пользователя, моделью GigaAM на компьютере без интернета или на своем сервере. 251 автотест. GigaAM понимает только русскую речь.
+**[Voice Input](https://github.com/pavel-logachev/voice-input) – голосовой ввод в поля Windows.** Зажали клавишу, сказали фразу, отпустили, и текст появился у курсора. Распознавание через OpenAI по ключу пользователя, на компьютере без интернета (модели GigaAM от Сбера или tinyasr от Telegram) или на своем сервере. 258 автотестов. GigaAM понимает только русскую речь, tinyasr – еще английскую и украинскую.
 
 [![Последний релиз](https://img.shields.io/github/v/release/pavel-logachev/voice-input?style=flat-square&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/voice-input/releases/latest) [![Проверки в CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/voice-input/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/voice-input/actions/workflows/ci.yml) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/voice-input?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/voice-input/blob/main/LICENSE)
 
@@ -34,7 +34,7 @@
 
 ## Как я проверяю код, который пишут агенты
 
-- У каждого проекта автотесты и CI. 726 тестов в Tender Radar, 551 в DSH Mobile, 251 в Voice Input.
+- У каждого проекта автотесты и CI. 726 тестов в Tender Radar, 551 в DSH Mobile, 258 в Voice Input.
 - Факты, цифры и деньги проверяет код, а не модель. Телефон в карточке Tender Radar сверяется с источником, цены и остатки в Stock Configurator подставляет код.
 - Решения с последствиями принимает человек: звонок, отправку КП, состав спецификации.
 - Ограничения и то, что не опубликовано, описаны в README каждого проекта.
