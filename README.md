@@ -1,56 +1,82 @@
-<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Павел Логачев. ИИ-агенты для продаж и закупок. Мой агент для поиска клиентов в госзакупках работает в боевом режиме, код открыт. 20 лет в ИТ, веду проекты системной интеграции до 250 млн ₽. Код открыт, тесты и CI, решения за человеком. Макет карточки лида в Telegram на синтетических данных, DSH Mobile на телефоне, оверлей Voice Input «Слушаю»."></picture></a>
+<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Pavel Logachev – Applied AI Agents & Business Automation. Tenders, Proposals, Docs & Payments · Telegram Bots, Web Services & Apps · 20 Years in IT · 2,400+ Tests · Harvard CS50 · logachev.net"></picture></a>
 
-[Сайт](https://logachev.net/) · [Все проекты](https://logachev.net/projects/) · [Написать в Telegram](https://t.me/pavel_logachev)
+[logachev.net](https://logachev.net/) · [All 13 Projects & Live Demos](https://logachev.net/projects/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Habr](https://habr.com/ru/users/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [Русская версия](README.ru.md)
 
-Внедряю ИИ-агентов в бизнес. Агент забирает рутину у сотрудников: находит целевые тендеры, готовит КП, отвечает клиентам. Людям остается работа, которая приносит деньги. В ИТ 20 лет: десять лет был инженером, последние десять и сейчас веду проекты системной интеграции для госсектора и крупных компаний до 250 млн ₽.
+I design and build applied AI agents for B2B operations – tender discovery, proposal assembly, technical documentation RAG, and payment-backed booking. When a workflow calls for a Telegram bot, web service, or Windows/Android app, I ship those too. Twenty years in IT: a decade hands-on in infrastructure and security, followed by a decade leading complex B2B sales and public procurement deals (44-FZ / 223-FZ).
 
-Свои ИИ-проекты делаю с командой ИИ-агентов. Код пишут агенты, я проектирую, проверяю и запускаю. Здесь их открытый код, релизы и ограничения.
+AI coding agents write the implementation under my architecture, test suites, and acceptance checks. This profile hosts the open-source repositories, releases, CI pipelines, and documented boundaries of each system.
 
-## Главные проекты
+## Featured Projects
 
-<a href="https://github.com/pavel-logachev/ai-tender-radar"><picture><source media="(max-width: 767px)" srcset="assets/card-ai-tender-radar-mobile.png"><img src="assets/card-ai-tender-radar.png" alt="AI Tender Radar, ИИ-агент, работает: макет карточки лида в Telegram на синтетических данных - закупка, срок, заказчик, контакт и начало разговора."></picture></a>
+<a href="https://github.com/pavel-logachev/ai-tender-radar"><picture><source media="(max-width: 767px)" srcset="assets/card-ai-tender-radar-mobile.png"><img src="assets/card-ai-tender-radar.png" alt="AI Tender Radar – Public tender discovery and verified B2B sales leads. AI Agent in production. Python, SQLite, Telegram, 726 tests, AGPL-3.0. Synthetic data."></picture></a>
 
-**[AI Tender Radar](https://github.com/pavel-logachev/ai-tender-radar) – кому звонить, из открытых закупок.** Агент читает закупки серверов и СХД на Bidzaar, документы и отчетность ФНС, находит контакт с телефоном (бывает, что это номер отдела или приемной) и присылает менеджеру в Telegram карточку для звонка. Цифры телефона код сверяет с прочитанным источником. Работает в боевом режиме, разобрал закупки сотен компаний. 726 тестов.
+**[AI Tender Radar](https://github.com/pavel-logachev/ai-tender-radar) – verified B2B sales leads from public procurement.** Reads server and storage tenders on Bidzaar, extracts requirements from tender documents and Federal Tax Service financial filings, verifies every phone number in code against the read source text, and sends a ready-to-call card to Telegram. Running in production across hundreds of companies; 726 automated tests.
 
-[![Проверки в CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/ai-tender-radar/quality.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/ai-tender-radar/actions/workflows/quality.yml) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/ai-tender-radar?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/ai-tender-radar/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/ai-tender-radar/quality.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/ai-tender-radar/actions/workflows/quality.yml) [![License](https://img.shields.io/github/license/pavel-logachev/ai-tender-radar?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/ai-tender-radar/blob/main/LICENSE)
 
-**Что посмотреть:** [сверка контактов с источником](https://github.com/pavel-logachev/ai-tender-radar/blob/main/agent_radar/lead_agent/grounding.py) · [архитектура](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/ARCHITECTURE.md) · [протокол проверки](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/VERIFICATION.md) · [что опубликовано](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/PUBLICATION_BOUNDARY.md) · [разбор в журнале](https://logachev.net/journal/ii-agent-dlya-generacii-lidov-zakupki/) · [демо на 1 минуту](https://logachev.net/ai/tendery/#demo)
+**Inspect:** [contact grounding in code](https://github.com/pavel-logachev/ai-tender-radar/blob/main/agent_radar/lead_agent/grounding.py) · [architecture](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/ARCHITECTURE.md) · [verification protocol](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/VERIFICATION.md) · [publication boundary](https://github.com/pavel-logachev/ai-tender-radar/blob/main/docs/PUBLICATION_BOUNDARY.md) · [1-min interactive demo](https://logachev.net/ai/tendery/#demo)
 
-<a href="https://github.com/pavel-logachev/dsh-mobile"><picture><source media="(max-width: 767px)" srcset="assets/card-dsh-mobile-mobile.png"><img src="assets/card-dsh-mobile.png" alt="DSH Mobile, приложение для Android, выпущено: список чатов, чат с работающим агентом и выбор проекта."></picture></a>
+---
 
-**[DSH Mobile](https://github.com/pavel-logachev/dsh-mobile) – управление ИИ-агентами с телефона.** Неофициальный Android-клиент для DeepSeek Harness: чат проекта, задача агенту, ответ в реальном времени и уведомление, когда агент закончил. Приложение, плагин для компьютера и защищенное соединение по Wi-Fi или через Tailscale, без облака. 551 модульный тест у приложения, 389 у плагина.
+<a href="https://github.com/pavel-logachev/dsh-mobile"><picture><source media="(max-width: 767px)" srcset="assets/card-dsh-mobile-mobile.png"><img src="assets/card-dsh-mobile.png" alt="DSH Mobile – Control PC coding agents from your Android phone. Android 8+, Kotlin, Jetpack Compose, 940 tests, MIT."></picture></a>
 
-[![Последний релиз](https://img.shields.io/github/v/release/pavel-logachev/dsh-mobile?style=flat-square&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/dsh-mobile/releases/latest) [![Проверки в CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/dsh-mobile/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/dsh-mobile/actions/workflows/ci.yml) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/dsh-mobile?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/dsh-mobile/blob/main/LICENSE)
+**[DSH Mobile](https://github.com/pavel-logachev/dsh-mobile) – control PC coding agents from your phone.** Unofficial Android client and desktop host plugin for DeepSeek Harness. Pairs via QR code over Wi-Fi or Tailscale with zero cloud relay: browse all project chats, stream live Markdown replies, attach photos or files, steer active runs, and receive notifications. 551 Android unit tests and 389 host plugin tests.
 
-**Что посмотреть:** [архитектура](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/ARCHITECTURE.md) · [протокол](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/PROTOCOL.md) · [безопасность](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/SECURITY.md) · [технический разбор на Хабре](https://habr.com/ru/articles/1099110/) · [скачать APK](https://github.com/pavel-logachev/dsh-mobile/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/pavel-logachev/dsh-mobile?style=flat-square&label=release&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/dsh-mobile/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/dsh-mobile/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/dsh-mobile/actions/workflows/ci.yml) [![Stars](https://img.shields.io/github/stars/pavel-logachev/dsh-mobile?style=flat-square&label=stars&labelColor=0b0f14&color=5ee7ff)](https://github.com/pavel-logachev/dsh-mobile/stargazers) [![License](https://img.shields.io/github/license/pavel-logachev/dsh-mobile?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/dsh-mobile/blob/main/LICENSE)
 
-<a href="https://github.com/pavel-logachev/voice-input"><picture><source media="(max-width: 767px)" srcset="assets/card-voice-input-mobile.png"><img src="assets/card-voice-input.png" alt="Voice Input, приложение для Windows, выпущено: оверлей диктовки в трех состояниях - «Слушаю», «Распознаю», «Готово»."></picture></a>
+**Inspect:** [architecture](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/ARCHITECTURE.md) · [protocol](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/PROTOCOL.md) · [security model](https://github.com/pavel-logachev/dsh-mobile/blob/main/docs/SECURITY.md) · [deep-dive article (Habr)](https://habr.com/ru/articles/1099110/) · [download APK](https://github.com/pavel-logachev/dsh-mobile/releases/latest)
 
-**[Voice Input](https://github.com/pavel-logachev/voice-input) – голосовой ввод в поля Windows.** Зажали клавишу, сказали фразу, отпустили, и текст появился у курсора. Распознавание через OpenAI по ключу пользователя, на компьютере без интернета (модели GigaAM от Сбера или tinyasr от Telegram) или на своем сервере. 258 автотестов. GigaAM понимает только русскую речь, tinyasr – еще английскую и украинскую.
+---
 
-[![Последний релиз](https://img.shields.io/github/v/release/pavel-logachev/voice-input?style=flat-square&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/voice-input/releases/latest) [![Проверки в CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/voice-input/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/voice-input/actions/workflows/ci.yml) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/voice-input?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/voice-input/blob/main/LICENSE)
+<a href="https://github.com/pavel-logachev/bron"><picture><source media="(max-width: 767px)" srcset="assets/card-bron-mobile.png"><img src="assets/card-bron.png" alt="Bron – AI service booking with YooKassa prepayment and MCP server. Python, FastAPI, MCP, 331 tests, MIT."></picture></a>
 
-**Что посмотреть:** [архитектура](https://github.com/pavel-logachev/voice-input/blob/main/docs/ARCHITECTURE.md) · [тесты](https://github.com/pavel-logachev/voice-input/tree/main/tests) · [исследование локальных моделей](https://github.com/pavel-logachev/voice-input/blob/main/docs/MODEL_RESEARCH.md) · [скачать установщик](https://github.com/pavel-logachev/voice-input/releases/latest)
+**[Bron](https://github.com/pavel-logachev/bron) – AI service booking with YooKassa prepayment and an MCP server.** Built at the YooKassa MCP Hackathon (Dec 2026). A chat receptionist matches services and slots, holds bookings for 15 minutes, confirms strictly on real YooKassa payment status with 54-FZ receipts, and exposes a 10-tool MCP endpoint so external buyer AI agents can book while humans pay. 331 automated tests and zero invariant violations across 102 eval cases.
 
-## Как я проверяю код, который пишут агенты
+[![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/bron/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/bron/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/pavel-logachev/bron?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/bron/blob/main/LICENSE)
 
-- У каждого проекта автотесты и CI. 726 тестов в Tender Radar, 551 в DSH Mobile, 258 в Voice Input.
-- Факты, цифры и деньги проверяет код, а не модель. Телефон в карточке Tender Radar сверяется с источником, цены и остатки в Stock Configurator подставляет код.
-- Решения с последствиями принимает человек: звонок, отправку КП, состав спецификации.
-- Ограничения и то, что не опубликовано, описаны в README каждого проекта.
+**Inspect:** [live sandbox](https://bron.hack.logachev.net) · [specification](https://github.com/pavel-logachev/bron/blob/main/docs/SPEC.md) · [architecture](https://github.com/pavel-logachev/bron/blob/main/docs/ARCHITECTURE.md) · [eval report](https://github.com/pavel-logachev/bron/blob/main/eval/REPORT.md) · [case overview](https://logachev.net/projects/#case-bron)
 
-## Другие проекты
+---
 
-- **[Stock Configurator](https://github.com/pavel-logachev/stock-configurator)** – черновик серверной спецификации в Excel из наличия на складе дистрибьютора. Цены и остатки подставляет код, состав подтверждает инженер. Первая рабочая версия.
-- **[«Пора»](https://github.com/pavel-logachev/pora)** – напоминания о лекарствах на Android, напоминания и справочник ЕСКЛП на 23 001 препарат работают без аккаунта и интернета. 78 автотестов.
-- **[AI Proposal Builder](https://logachev.net/journal/kommercheskoe-predlozhenie-ii/)** – КП по шаблону компании в DOCX и PDF, суммы и НДС считает программа. Первая рабочая версия.
-- **[Портал заявок на поддержку предприятий](https://logachev.net/projects/#case-fund-portal)** – реестр заявок, этапы, роли и генерация документов. Пилот и прототип, код закрыт.
-- **[«Реснички от Юли»](https://resnichki.moscow/)** – сайт студии и реклама, заявки сразу в Telegram. Клиентский проект, код закрыт.
+<a href="https://github.com/pavel-logachev/digital-mechanic"><picture><source media="(max-width: 767px)" srcset="assets/card-digital-mechanic-mobile.png"><img src="assets/card-digital-mechanic.png" alt="Digital Mechanic – Fleet engine diagnostics with PDF manual citations. Python, FastAPI, RAG, 68 tests, MIT."></picture></a>
 
-## Работа со мной
+**[Digital Mechanic](https://github.com/pavel-logachev/digital-mechanic) – AI assistant for fleet engine diagnostics.** Built at the Softline "IIkuznitsa" Hackathon (Nov 2026). Translates acoustic ML diagnostic verdicts into plain shop-floor guidance, answers voice and text questions strictly from the vehicle's engine PDF manual with clickable page citations, and drafts maintenance work orders that submit only after mechanic confirmation. 68 automated tests.
 
-Делаю ИИ-агентов и автоматизацию (внедрение от 50 000 ₽ за 2–4 недели, сопровождение от 9 900 ₽ в месяц), а также сайты, Telegram-ботов, веб-сервисы и приложения. Цены и сроки на [logachev.net](https://logachev.net/). Разбор задачи на 20–30 минут бесплатный, цену называю до начала работы, 30 дней исправлений после запуска.
+[![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/digital-mechanic/tests.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/digital-mechanic/actions/workflows/tests.yml) [![License](https://img.shields.io/github/license/pavel-logachev/digital-mechanic?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/digital-mechanic/blob/main/LICENSE)
 
-Написать: [Telegram](https://t.me/pavel_logachev) · [pavel@logachev.net](mailto:pavel@logachev.net). Работаю из Москвы, удаленно по России и СНГ.
+**Inspect:** [live sandbox](https://mechanic.logachev.net) · [walkthrough video](https://mechanic.logachev.net/demo.mp4) · [case overview](https://logachev.net/projects/#case-digital-mechanic)
 
-В ноябре 2026 года прошел онлайн-курс Хельсинкского университета «Elements of AI» ([сертификат](https://certificates.mooc.fi/validate/5bdkbulf8vh)) и три курса Гарвардского университета: CS50P по программированию на Python ([сертификат](https://cs50.harvard.edu/certificates/0d190f08-a16f-459b-a193-17d1925ad103)), CS50AI по искусственному интеллекту ([сертификат](https://cs50.harvard.edu/certificates/d9e58d37-88c4-44ed-8af4-91d687e829b3)) и CS50 SQL по базам данных ([сертификат](https://cs50.harvard.edu/certificates/52838d96-925d-4ce2-8ff1-4610fe8f51a1)).
+---
+
+<a href="https://github.com/pavel-logachev/voice-input"><picture><source media="(max-width: 767px)" srcset="assets/card-voice-input-mobile.png"><img src="assets/card-voice-input.png" alt="Voice Input – Global hotkey voice dictation for Windows. Windows 10/11, .NET 10, Offline STT, 258 tests, MIT."></picture></a>
+
+**[Voice Input](https://github.com/pavel-logachev/voice-input) – global hotkey voice dictation for Windows.** Hold `Ctrl + Shift + Space`, speak, release, and text pastes straight at the cursor without switching windows. Supports OpenAI API, local offline recognition (Sber GigaAM or Telegram tinyasr), and self-hosted OpenAI-compatible servers. 258 automated tests.
+
+[![Latest Release](https://img.shields.io/github/v/release/pavel-logachev/voice-input?style=flat-square&label=release&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/voice-input/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/voice-input/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/voice-input/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/pavel-logachev/voice-input?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/voice-input/blob/main/LICENSE)
+
+**Inspect:** [architecture](https://github.com/pavel-logachev/voice-input/blob/main/docs/ARCHITECTURE.md) · [test suite](https://github.com/pavel-logachev/voice-input/tree/main/tests) · [offline model benchmarks](https://github.com/pavel-logachev/voice-input/blob/main/docs/MODEL_RESEARCH.md) · [download installer](https://github.com/pavel-logachev/voice-input/releases/latest)
+
+## Engineering Principles
+
+- **Deterministic code owns facts and money.** Phone numbers in Tender Radar are grounded against source text; prices, stock counts, and totals in Stock Configurator and Bron come from code and live APIs, never model guesses.
+- **LLMs handle unstructured input and drafting.** Parsing messy tender specs, matching free-text client requests, citing technical PDFs, and drafting outreach or work orders.
+- **Humans approve consequential actions.** Sales calls, refunds, proposal dispatch, and maintenance orders require explicit human confirmation.
+- **2,400+ automated tests in CI.** Every flagship repository ships with automated test suites, lint checks, and explicit scope boundaries in its README.
+
+## More Repositories & Case Studies
+
+| Project | What it does | Stack / Status |
+| --- | --- | --- |
+| **[Stock Configurator](https://github.com/pavel-logachev/stock-configurator)** | Turns a Telegram request into a draft Excel server specification from distributor inventory; code checks SKUs and totals, engineer confirms | Python · FastAPI · PostgreSQL · AGPL-3.0 |
+| **[Pora](https://github.com/pavel-logachev/pora)** | Local-first Android medication schedule and intake history with zero cloud or account, plus an offline 23,001-drug reference | TypeScript · React Native · SQLite · 78 tests · v1.1.0 · MIT |
+| **[AI Proposal Builder](https://logachev.net/journal/kommercheskoe-predlozhenie-ii/)** | Builds DOCX and PDF commercial proposals from company templates; code calculates sums and VAT | First working version · closed source |
+| **[Enterprise Grant Portal](https://logachev.net/projects/#case-fund-portal)** | Two-portal application registry with stages, access roles, and document generation | Pilot & prototype · closed source |
+| **[Resnichki Studio](https://resnichki.moscow/)** | Business website, course landing page, ad acquisition, and instant Telegram lead routing | Live client project · closed source |
+| **[Yandex Cloud DevOps](https://github.com/pavel-logachev/netology-devops-diploma)** | Fault-tolerant web stack with Terraform, Ansible, ALB, Prometheus, Grafana, ELK & [practice labs](https://github.com/pavel-logachev/netology-homeworks) | HCL · Ansible · Docker · SQL |
+
+## Working Together & Credentials
+
+I build applied AI agent pilots on a single business workflow (2–4 weeks), as well as Telegram bots, web services, and desktop/mobile tools. Scope, live interactive demos, and pricing live on **[logachev.net](https://logachev.net/)** – free 20–30 minute workflow breakdown with no formal spec required, and 30 days of post-launch bug fixes.
+
+- **Reach out:** [Telegram](https://t.me/pavel_logachev) · [pavel@logachev.net](mailto:pavel@logachev.net) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Habr](https://habr.com/ru/users/pavel-logachev/)
+- **Credentials (Nov 2026):** Harvard [CS50P](https://cs50.harvard.edu/certificates/0d190f08-a16f-459b-a193-17d1925ad103) (Python) · Harvard [CS50AI](https://cs50.harvard.edu/certificates/d9e58d37-88c4-44ed-8af4-91d687e829b3) (Artificial Intelligence) · Harvard [CS50 SQL](https://cs50.harvard.edu/certificates/52838d96-925d-4ce2-8ff1-4610fe8f51a1) (Databases) · University of Helsinki [Elements of AI](https://certificates.mooc.fi/validate/5bdkbulf8vh)
