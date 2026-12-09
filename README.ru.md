@@ -56,6 +56,16 @@
 
 **Посмотреть:** [архитектура](https://github.com/pavel-logachev/voice-input/blob/main/docs/ARCHITECTURE.md) · [тесты](https://github.com/pavel-logachev/voice-input/tree/main/tests) · [сравнение локальных моделей](https://github.com/pavel-logachev/voice-input/blob/main/docs/MODEL_RESEARCH.md) · [скачать установщик](https://github.com/pavel-logachev/voice-input/releases/latest)
 
+---
+
+<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Пора 2.0.0 – напоминания о приеме лекарств и учет аптечки на Android, без аккаунта и интернета. 102 теста, MIT."></picture></a>
+
+**[«Пора»](https://github.com/pavel-logachev/pora) – напоминания о приеме лекарств и учет аптечки на Android (`v2.0.0`, готовится релиз в RuStore).** Автономная сборка для RuStore работает полностью локально на телефоне – без аккаунта, рекламы и сетевых запросов. Монохромный интерфейс в OLED-темной и теплой светлой темах, новая адаптивная иконка, гибкие графики (ежедневно, по дням недели, интервалы, циклы, «по необходимости»), точные будильники Android с экраном диагностики надежности напоминаний, 12-сегментная шкала остатков с прогнозом в днях, календарь истории со сводкой для врача и экспортом CSV, а также офлайн-справочник ЕСКЛП Минздрава РФ на 23 366 препаратов (обновлен 09.12.2026). 102 теста приложения, 8 тестов бэкенда, Expo Doctor 21/21.
+
+[![Релиз](https://img.shields.io/github/v/release/pavel-logachev/pora?style=flat-square&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&labelColor=0b0f14&color=2dd4a8)](https://github.com/pavel-logachev/pora/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/pora/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/pora/actions) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/pora?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/pora/blob/main/LICENSE)
+
+**Посмотреть:** [релиз 2.0.0](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.0.0.md) · [архитектура](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [кейс на сайте](https://logachev.net/projects/#case-pora) · [скачать APK](https://github.com/pavel-logachev/pora/releases/latest)
+
 ## Инженерные принципы
 
 - **Цифры, деньги и факты держит детерминированный код.** Телефон в Tender Radar сверяется с прочитанным текстом, цены и остатки в Stock Configurator и «Брони» берутся из кода и API без догадок модели.
@@ -68,7 +78,6 @@
 | Проект | Что делает | Стек и статус |
 | --- | --- | --- |
 | **[Stock Configurator](https://github.com/pavel-logachev/stock-configurator)** | Черновик серверной спецификации в Excel из наличия склада дистрибьютора; артикулы и суммы проверяет код, состав подтверждает инженер | Python · FastAPI · PostgreSQL · AGPL-3.0 |
-| **[«Пора»](https://github.com/pavel-logachev/pora)** | Напоминания о лекарствах на Android без аккаунта и интернета, справочник ЕСКЛП на 23 001 препарат | TypeScript · React Native · SQLite · 78 тестов · v1.1.0 · MIT |
 | **[AI Proposal Builder](https://logachev.net/journal/kommercheskoe-predlozhenie-ii/)** | КП по шаблону компании в DOCX и PDF, суммы и НДС считает программа | Первая рабочая версия · код закрыт |
 | **[Портал заявок на поддержку](https://logachev.net/projects/#case-fund-portal)** | Два личных кабинета, этапы согласования, роли и генерация документов | Пилот и прототип · код закрыт |
 | **[«Реснички от Юли»](https://resnichki.moscow/)** | Сайт студии, лендинг курса, реклама и мгновенные заявки в Telegram | Работает · код закрыт |

@@ -56,6 +56,16 @@ AI coding agents write the implementation under my architecture, test suites, an
 
 **Inspect:** [architecture](https://github.com/pavel-logachev/voice-input/blob/main/docs/ARCHITECTURE.md) · [test suite](https://github.com/pavel-logachev/voice-input/tree/main/tests) · [offline model benchmarks](https://github.com/pavel-logachev/voice-input/blob/main/docs/MODEL_RESEARCH.md) · [download installer](https://github.com/pavel-logachev/voice-input/releases/latest)
 
+---
+
+<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Pora 2.0.0 – Local-first Android medication reminders and stock tracking. Android 7+, React Native, SQLite, 102 tests, MIT."></picture></a>
+
+**[Pora](https://github.com/pavel-logachev/pora) – local-first Android medication reminders and stock tracking (`v2.0.0`, RuStore release coming next).** Works completely offline in the RuStore Edition with zero account, ads, or cloud requests. Ships with a monochrome OLED dark / warm light UI, Braun-inspired capsule icon, flexible schedules (daily, weekday, interval, cyclic, as-needed), exact Android alarms with built-in reminder health diagnostics, 12-segment stock tracking with days-left forecast, adherence calendar with doctor summary & CSV export, and an offline 23,366-drug Russian Ministry of Health (ESKLP) reference updated Dec 9, 2026. 102 app tests, 8 backend tests, Expo Doctor 21/21.
+
+[![Latest Release](https://img.shields.io/github/v/release/pavel-logachev/pora?style=flat-square&label=release&labelColor=0b0f14&color=2dd4a8)](https://github.com/pavel-logachev/pora/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/pora/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/pora/actions) [![License](https://img.shields.io/github/license/pavel-logachev/pora?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/pora/blob/main/LICENSE)
+
+**Inspect:** [release notes 2.0.0](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.0.0.md) · [architecture](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [case overview](https://logachev.net/projects/#case-pora) · [download APK](https://github.com/pavel-logachev/pora/releases/latest)
+
 ## Engineering Principles
 
 - **Deterministic code owns facts and money.** Phone numbers in Tender Radar are grounded against source text; prices, stock counts, and totals in Stock Configurator and Bron come from code and live APIs, never model guesses.
@@ -68,7 +78,6 @@ AI coding agents write the implementation under my architecture, test suites, an
 | Project | What it does | Stack / Status |
 | --- | --- | --- |
 | **[Stock Configurator](https://github.com/pavel-logachev/stock-configurator)** | Turns a Telegram request into a draft Excel server specification from distributor inventory; code checks SKUs and totals, engineer confirms | Python · FastAPI · PostgreSQL · AGPL-3.0 |
-| **[Pora](https://github.com/pavel-logachev/pora)** | Local-first Android medication schedule and intake history with zero cloud or account, plus an offline 23,001-drug reference | TypeScript · React Native · SQLite · 78 tests · v1.1.0 · MIT |
 | **[AI Proposal Builder](https://logachev.net/journal/kommercheskoe-predlozhenie-ii/)** | Builds DOCX and PDF commercial proposals from company templates; code calculates sums and VAT | First working version · closed source |
 | **[Enterprise Grant Portal](https://logachev.net/projects/#case-fund-portal)** | Two-portal application registry with stages, access roles, and document generation | Pilot & prototype · closed source |
 | **[Resnichki Studio](https://resnichki.moscow/)** | Business website, course landing page, ad acquisition, and instant Telegram lead routing | Live client project · closed source |
