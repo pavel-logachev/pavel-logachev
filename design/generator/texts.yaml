@@ -60,8 +60,8 @@ profile:
     dsh-mobile:
       name: DSH Mobile
       line: Управление ИИ-агентами с телефона
-      kind: Приложение для Android · выпущено
-      meta: Android 8+ · Kotlin · Compose · MIT
+      kind: Приложение для Android · v1.0.0
+      meta: Android 8+ · Kotlin · Compose · 960 тестов · GPL-3.0
     voice-input:
       name: Voice Input
       line: Голосовой ввод без переключения между окнами
@@ -85,7 +85,7 @@ products:
   dsh-mobile:
     name: DSH Mobile
     subtitle: [Агент на компьютере, Задачи с телефона]
-    note: Чаты DSH и уведомления на Android
+    note: Чаты DSH и офлайн-голос на Android
   voice-input:
     name: Voice Input
     subtitle: [Диктуйте в поля ввода Windows]
@@ -108,9 +108,9 @@ tender_scheme:
   note: Закупка без телефона остается в журнале и менеджеру не уходит. Сверка не подтверждает актуальность номера; добавочный не проверяется.
 
 dsh_screens:
-  - {file: dsh-home-dark.png, caption: "Чаты разных проектов на одном экране."}
-  - {file: dsh-chat-running.png, caption: "Ответ в Markdown во время работы агента."}
-  - {file: dsh-new-chat.png, caption: "Выбор проекта перед началом нового чата."}
+  - {file: dsh-home-dark.png, caption: "Чаты проектов и раздел «Сейчас работают»."}
+  - {file: dsh-chat-running.png, caption: "Подсветка кода, diff и офлайн-диктовка."}
+  - {file: dsh-new-chat.png, caption: "Вопросы агента и выбор ответа с телефона."}
 
 # SYNTHETIC: макет карточки Telegram по формату agent_radar/lead_agent/card.py
 # и кнопкам из agent_radar/store.py. Все значения вымышлены; имя заказчика и номер — как в синтетических тестах.

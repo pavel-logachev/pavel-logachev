@@ -18,9 +18,9 @@
 
 ---
 
-<a href="https://github.com/pavel-logachev/dsh-mobile"><picture><source media="(max-width: 767px)" srcset="assets/card-dsh-mobile-mobile.png"><img src="assets/card-dsh-mobile.png" alt="DSH Mobile – управление ИИ-агентами на ПК с Android. Kotlin, Compose, 940 тестов, MIT."></picture></a>
+<a href="https://github.com/pavel-logachev/dsh-mobile"><picture><source media="(max-width: 767px)" srcset="assets/card-dsh-mobile-mobile.png"><img src="assets/card-dsh-mobile.png" alt="DSH Mobile 1.0.0 – управление ИИ-агентами на ПК с Android и офлайн-диктовкой tinyasr. Kotlin, Compose, 960 тестов, GPL-3.0."></picture></a>
 
-**[DSH Mobile](https://github.com/pavel-logachev/dsh-mobile) – управление ИИ-агентами с телефона.** Неофициальный Android-клиент и плагин для DeepSeek Harness: подключение по QR через Wi-Fi или Tailscale без облака, чаты всех проектов, ответы в реальном времени, фото, файлы и уведомления. 551 тест в приложении и 389 в плагине.
+**[DSH Mobile](https://github.com/pavel-logachev/dsh-mobile) – управление ИИ-агентами с телефона (`v1.0.0`, отправлено в RuStore).** Неофициальный Android-клиент и плагин для DeepSeek Harness (`0.2.0`–`0.3.0`): подключение по QR через Wi-Fi или Tailscale без облака, встроенная офлайн-диктовка `tinyasr` (`en-ru-uk`), подсветка кода и diff, интерактивные вопросы агента, закрепление проектов, фото, файлы, уведомления и встроенный демо-режим. 560 тестов в приложении, 381 в плагине и 19 в relay. GNU GPL-3.0.
 
 [![Релиз](https://img.shields.io/github/v/release/pavel-logachev/dsh-mobile?style=flat-square&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&labelColor=0b0f14&color=c3f451)](https://github.com/pavel-logachev/dsh-mobile/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/dsh-mobile/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/dsh-mobile/actions/workflows/ci.yml) [![Звезды](https://img.shields.io/github/stars/pavel-logachev/dsh-mobile?style=flat-square&label=stars&labelColor=0b0f14&color=5ee7ff)](https://github.com/pavel-logachev/dsh-mobile/stargazers) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/dsh-mobile?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/dsh-mobile/blob/main/LICENSE)
 
