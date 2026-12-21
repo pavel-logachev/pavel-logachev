@@ -1,10 +1,10 @@
-<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Павел Логачев – прикладные ИИ-агенты и софт для B2B: тендеры, КП, документы и платежи · Telegram-боты, веб-сервисы и приложения · logachev.net"></picture></a>
+<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Павел Логачев – архитектор ИИ-систем и цифровых продуктов: ИИ-агенты, сайты и 3D, боты TG и MAX, веб-сервисы и приложения · logachev.net"></picture></a>
 
-[logachev.net](https://logachev.net/) · [Все 13 проектов и демо](https://logachev.net/projects/) · [Статьи на Хабре](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [English version](README.md)
+[logachev.net](https://logachev.net/) · [Мой AI-сетап и MCP](https://logachev.net/setup/) · [Все 14 проектов и демо](https://logachev.net/projects/) · [Статьи на Хабре](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [English version](README.md)
 
-Проектирую и внедряю прикладных ИИ-агентов для B2B: отбор тендеров, сборка КП, работа с техдокументацией и запись с оплатой. Когда задаче нужен Telegram-бот, веб-сервис, сайт или приложение под Windows и Android – делаю и их. В ИТ 20 лет: первые десять лет руками в инфраструктуре и ИБ, следующие десять – в крупных B2B-продажах и закупках по 44-ФЗ и 223-ФЗ.
+Архитектор ИИ-систем и цифровых продуктов. Проектирую и запускаю ИИ-агентов, сайты с 3D, ботов и Mini Apps для Telegram и MAX, веб-сервисы и приложения для Android, iOS и Windows – полный цикл от архитектуры до продакшена. В ИТ 20 лет: первые десять лет руками в инфраструктуре и ИБ, следующие десять – в крупных B2B-продажах, системной интеграции и закупках по 44-ФЗ и 223-ФЗ.
 
-Код в проектах пишут ИИ-агенты под моей архитектурой, тестами и приемкой. Здесь открытые репозитории, релизы, CI и честные границы каждого решения.
+Работаю в собственном мультиагентном контуре разработки с разделением ролей моделей, общей памятью, живой браузерной приемкой и тысячами автопроверок – подробная архитектура и публичный read-only MCP-сервер профиля (`https://logachev.net/mcp`) открыты на **[logachev.net/setup/](https://logachev.net/setup/)**. Здесь открытые репозитории, релизы, CI и честные границы каждого решения.
 
 ## Ключевые проекты
 
@@ -85,7 +85,8 @@
 
 ## Сотрудничество и сертификаты
 
-Делаю пилоты ИИ-агентов на одном процессе (от 50 000 ₽, 2–4 недели), а также Telegram-ботов, веб-сервисы, сайты и приложения. Актуальные цены, сроки и живые демо – на **[logachev.net](https://logachev.net/)**. Бесплатный разбор задачи за 20–30 минут без ТЗ, 30 дней исправлений после запуска.
+Разрабатываю и запускаю продукты под ключ по договору ИП (ИИ-агенты, сайты и 3D-витрины, боты для Telegram и MAX, веб-сервисы и приложения), выстраиваю AI-контуры для команд, а также открыт к архитектурному консалтингу и ролям AI Architect / Head of AI. Цены, 14 живых проектов, архитектура AI-сетапа и публичный MCP – на **[logachev.net](https://logachev.net/)**.
 
+- **Публичный MCP (read-only):** `https://logachev.net/mcp` · [Архитектура и JSON-конфиг](https://logachev.net/setup/#mcp)
 - **Связаться:** [Telegram](https://t.me/pavel_logachev) · [pavel@logachev.net](mailto:pavel@logachev.net) · [Хабр](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · Москва, удаленно по России и СНГ
 - **Сертификаты (ноябрь 2026):** Гарвард [CS50P](https://cs50.harvard.edu/certificates/0d190f08-a16f-459b-a193-17d1925ad103) (Python) · [CS50AI](https://cs50.harvard.edu/certificates/d9e58d37-88c4-44ed-8af4-91d687e829b3) (ИИ) · [CS50 SQL](https://cs50.harvard.edu/certificates/52838d96-925d-4ce2-8ff1-4610fe8f51a1) (базы данных) · Хельсинкский университет [Elements of AI](https://certificates.mooc.fi/validate/5bdkbulf8vh)

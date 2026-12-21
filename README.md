@@ -1,10 +1,10 @@
-<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Pavel Logachev – Applied AI Agents & Business Automation. Tenders, Proposals, Docs & Payments · Telegram Bots, Web Services & Apps · 20 Years in IT · 2,400+ Tests · Harvard CS50 · logachev.net"></picture></a>
+<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Pavel Logachev – AI Systems & Digital Products Architect. AI Agents, Web & 3D, Telegram & MAX Bots, Apps · 20 Years in IT · 14 Projects · Harvard CS50 · logachev.net"></picture></a>
 
-[logachev.net](https://logachev.net/) · [All 13 Projects & Live Demos](https://logachev.net/projects/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Habr](https://habr.com/ru/users/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [Русская версия](README.ru.md)
+[logachev.net](https://logachev.net/) · [AI Setup & Public MCP](https://logachev.net/setup/) · [All 14 Projects & Live Demos](https://logachev.net/projects/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Habr](https://habr.com/ru/users/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [Русская версия](README.ru.md)
 
-I design and build applied AI agents for B2B operations – tender discovery, proposal assembly, technical documentation RAG, and payment-backed booking. When a workflow calls for a Telegram bot, web service, or Windows/Android app, I ship those too. Twenty years in IT: a decade hands-on in infrastructure and security, followed by a decade leading complex B2B sales and public procurement deals (44-FZ / 223-FZ).
+AI Systems & Digital Products Architect. I design, build, and ship applied AI agents, modern websites & 3D showcases, bots and Mini Apps for Telegram and MAX, web services, and native Windows/Android/iOS apps – full cycle from architecture to production. Twenty years in IT: a decade hands-on in infrastructure and security, followed by a decade leading complex B2B sales and public procurement deals (44-FZ / 223-FZ).
 
-AI coding agents write the implementation under my architecture, test suites, and acceptance checks. This profile hosts the open-source repositories, releases, CI pipelines, and documented boundaries of each system.
+I work inside a dedicated multi-agent engineering workflow with role-separated models, shared long-term memory, live browser QA, and thousands of automated checks – read the full architecture and connect your AI assistant to my public read-only MCP endpoint (`https://logachev.net/mcp`) on **[logachev.net/setup/](https://logachev.net/setup/)**. This profile hosts the open-source repositories, releases, CI pipelines, and documented boundaries of each system.
 
 ## Featured Projects
 
@@ -85,7 +85,8 @@ AI coding agents write the implementation under my architecture, test suites, an
 
 ## Working Together & Credentials
 
-I build applied AI agent pilots on a single business workflow (2–4 weeks), as well as Telegram bots, web services, and desktop/mobile tools. Scope, live interactive demos, and pricing live on **[logachev.net](https://logachev.net/)** – free 20–30 minute workflow breakdown with no formal spec required, and 30 days of post-launch bug fixes.
+I ship end-to-end commercial products (AI agent pilots in 2–4 weeks, websites & 3D showcases, Telegram/MAX bots, web services, and desktop/mobile apps), design multi-agent AI engineering workflows for teams, and am open to architectural consulting or AI Architect / Head of AI roles. Live demos, pricing, AI setup, and public MCP live on **[logachev.net](https://logachev.net/)**.
 
+- **Connect via MCP (read-only):** `https://logachev.net/mcp` · [Architecture & JSON config](https://logachev.net/setup/#mcp)
 - **Reach out:** [Telegram](https://t.me/pavel_logachev) · [pavel@logachev.net](mailto:pavel@logachev.net) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Habr](https://habr.com/ru/users/pavel-logachev/)
 - **Credentials (Nov 2026):** Harvard [CS50P](https://cs50.harvard.edu/certificates/0d190f08-a16f-459b-a193-17d1925ad103) (Python) · Harvard [CS50AI](https://cs50.harvard.edu/certificates/d9e58d37-88c4-44ed-8af4-91d687e829b3) (Artificial Intelligence) · Harvard [CS50 SQL](https://cs50.harvard.edu/certificates/52838d96-925d-4ce2-8ff1-4610fe8f51a1) (Databases) · University of Helsinki [Elements of AI](https://certificates.mooc.fi/validate/5bdkbulf8vh)
