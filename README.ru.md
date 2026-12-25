@@ -44,7 +44,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/digital-mechanic/tests.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/digital-mechanic/actions/workflows/tests.yml) [![Лицензия](https://img.shields.io/github/license/pavel-logachev/digital-mechanic?style=flat-square&label=%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/digital-mechanic/blob/main/LICENSE)
 
-**Посмотреть:** [живой стенд](https://mechanic.logachev.net) · [видео-демо](https://mechanic.logachev.net/demo.mp4) · [кейс на сайте](https://logachev.net/projects/#case-digital-mechanic)
+**Посмотреть:** [исходный код](https://github.com/pavel-logachev/digital-mechanic) · [кейс на сайте](https://logachev.net/projects/#case-digital-mechanic)
 
 ---
 

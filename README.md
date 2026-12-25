@@ -10,7 +10,7 @@ I work inside a dedicated multi-agent engineering workflow with role-separated m
 
 <a href="https://github.com/pavel-logachev/ai-tender-radar"><picture><source media="(max-width: 767px)" srcset="assets/card-ai-tender-radar-mobile.png"><img src="assets/card-ai-tender-radar.png" alt="AI Tender Radar – Public tender discovery and verified B2B sales leads. AI Agent in production. Python, SQLite, Telegram, 726 tests, AGPL-3.0. Synthetic data."></picture></a>
 
-**[AI Tender Radar](https://github.com/pavel-logachev/ai-tender-radar) – verified B2B sales leads from public procurement.** Reads server and storage tenders on Bidzaar, extracts requirements from tender documents and Federal Tax Service financial filings, verifies every phone number in code against the read source text, and sends a ready-to-call card to Telegram. Running in production across hundreds of companies; 726 automated tests.
+**[AI Tender Radar](https://github.com/pavel-logachev/ai-tender-radar) – verified B2B sales leads from public procurement.** Reads server and storage tenders on Bidzaar, extracts requirements from tender documents and Federal Tax Service financial filings, verifies every phone number in code against the read source text, and sends a ready-to-call card to Telegram. It has processed procurement notices from hundreds of companies; 726 automated tests.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/ai-tender-radar/quality.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/ai-tender-radar/actions/workflows/quality.yml) [![License](https://img.shields.io/github/license/pavel-logachev/ai-tender-radar?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/ai-tender-radar/blob/main/LICENSE)
 
@@ -44,7 +44,7 @@ I work inside a dedicated multi-agent engineering workflow with role-separated m
 
 [![CI](https://img.shields.io/github/actions/workflow/status/pavel-logachev/digital-mechanic/tests.yml?branch=main&style=flat-square&label=CI&labelColor=0b0f14)](https://github.com/pavel-logachev/digital-mechanic/actions/workflows/tests.yml) [![License](https://img.shields.io/github/license/pavel-logachev/digital-mechanic?style=flat-square&label=license&labelColor=0b0f14&color=7f99ad)](https://github.com/pavel-logachev/digital-mechanic/blob/main/LICENSE)
 
-**Inspect:** [live sandbox](https://mechanic.logachev.net) · [walkthrough video](https://mechanic.logachev.net/demo.mp4) · [case overview](https://logachev.net/projects/#case-digital-mechanic)
+**Inspect:** [source code](https://github.com/pavel-logachev/digital-mechanic) · [case overview](https://logachev.net/projects/#case-digital-mechanic)
 
 ---
 
