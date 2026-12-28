@@ -118,11 +118,11 @@ I work inside a dedicated multi-agent engineering workflow with role-separated m
 
 
 
-<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Pora 2.0 – Local-first Android medication reminders and stock tracking. Published on RuStore. Android 7+, React Native, SQLite, 106 tests, MIT."></picture></a>
+<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Pora 2.1 – Local-first Android medication reminders, native widget and stock tracking. Published on RuStore. Android 7+, React Native, SQLite, 286 tests, MIT."></picture></a>
 
 
 
-**[Pora](https://github.com/pavel-logachev/pora) – local-first Android medication reminders and stock tracking (`v2.0.1`, published on [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora)).** Works completely offline in the RuStore Edition with zero account, ads, or cloud requests (Android Auto Backup explicitly disabled). Ships with a monochrome OLED dark / warm light UI, Braun-inspired capsule icon, flexible schedules (daily, weekday, interval, cyclic, as-needed), exact Android alarms with built-in reminder health diagnostics, 12-segment stock tracking with days-left forecast, adherence calendar with doctor summary & CSV export, and an offline 23,366-drug Russian Ministry of Health (ESKLP) reference updated Dec 9, 2026. 106 app tests, 8 backend tests, Expo Doctor 21/21.
+**[Pora](https://github.com/pavel-logachev/pora) – local-first Android medication reminders and stock tracking (`v2.1.0`, published on [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora)).** Works completely offline in the RuStore Edition with zero account, ads, or cloud requests (Android Auto Backup explicitly disabled). Ships with a monochrome OLED dark / warm light UI, native "Next dose" home-screen widget with one-tap Taken & undo, Braun-inspired capsule icon, flexible schedules (daily, weekday, interval, cyclic, as-needed), exact Android alarms with fixed repeat handling and reminder health diagnostics, 12-segment stock tracking with days-left forecast, adherence calendar with doctor summary & CSV export, and an offline 23,366-drug Russian Ministry of Health (ESKLP) reference updated Dec 9, 2026. 242 app tests, 44 native Android tests, 8 backend tests, Expo Doctor 21/21.
 
 
 
@@ -130,7 +130,7 @@ I work inside a dedicated multi-agent engineering workflow with role-separated m
 
 
 
-**Inspect:** [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora) · [release notes 2.0.1](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.0.1.md) · [architecture](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [case overview](https://logachev.net/projects/#case-pora) · [download APK](https://github.com/pavel-logachev/pora/releases/latest)
+**Inspect:** [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora) · [release notes 2.1.0](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.1.0.md) · [architecture](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [case overview](https://logachev.net/projects/#case-pora) · [download APK](https://github.com/pavel-logachev/pora/releases/latest)
 
 
 
