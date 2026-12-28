@@ -118,11 +118,11 @@
 
 
 
-<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Пора 2.0 – напоминания о приеме лекарств и учет аптечки на Android, без аккаунта и интернета. Опубликовано в RuStore. 106 тестов, MIT."></picture></a>
+<a href="https://github.com/pavel-logachev/pora"><picture><source media="(max-width: 767px)" srcset="assets/card-pora-mobile.png"><img src="assets/card-pora.png" alt="Пора 2.1 – напоминания о приеме лекарств, нативный виджет и учет аптечки на Android, без аккаунта и интернета. Опубликовано в RuStore. 286 тестов, MIT."></picture></a>
 
 
 
-**[«Пора»](https://github.com/pavel-logachev/pora) – напоминания о приеме лекарств и учет аптечки на Android (`v2.0.1`, опубликовано в [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora)).** Автономная сборка для RuStore работает полностью локально на телефоне – без аккаунта, рекламы, сетевых запросов и системного облачного бэкапа Android. Монохромный интерфейс в OLED-темной и теплой светлой темах, новая адаптивная иконка, гибкие графики (ежедневно, по дням недели, интервалы, циклы, «по необходимости»), точные будильники Android с экраном диагностики надежности напоминаний, 12-сегментная шкала остатков с прогнозом в днях, календарь истории со сводкой для врача и экспортом CSV, а также офлайн-справочник ЕСКЛП Минздрава РФ на 23 366 препаратов (обновлен 09.12.2026). 106 тестов приложения, 8 тестов бэкенда, Expo Doctor 21/21.
+**[«Пора»](https://github.com/pavel-logachev/pora) – напоминания о приеме лекарств и учет аптечки на Android (`v2.1.0`, опубликовано в [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora)).** Автономная сборка для RuStore работает полностью локально на телефоне – без аккаунта, рекламы, сетевых запросов и системного облачного бэкапа Android. Монохромный интерфейс в OLED-темной и теплой светлой темах, нативный виджет «Ближайший прием» на главный экран с отметкой «Принял» в одно касание и отменой, адаптивная иконка, упрощенный экран добавления лекарства, гибкие графики, точные будильники Android с экраном диагностики надежности, 12-сегментная шкала остатков с прогнозом в днях, календарь истории со сводкой для врача и экспортом CSV, а также офлайн-справочник ЕСКЛП Минздрава РФ на 23 366 препаратов (обновлен 09.12.2026). 242 теста приложения, 44 нативных Android-теста, 8 тестов бэкенда, Expo Doctor 21/21.
 
 
 
@@ -130,7 +130,7 @@
 
 
 
-**Посмотреть:** [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora) · [релиз 2.0.1](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.0.1.md) · [архитектура](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [кейс на сайте](https://logachev.net/projects/#case-pora) · [скачать APK](https://github.com/pavel-logachev/pora/releases/latest)
+**Посмотреть:** [RuStore](https://www.rustore.ru/catalog/app/net.logachev.pora) · [релиз 2.1.0](https://github.com/pavel-logachev/pora/blob/main/docs/release/RELEASE_NOTES_2.1.0.md) · [архитектура](https://github.com/pavel-logachev/pora/blob/main/docs/ARCHITECTURE.md) · [кейс на сайте](https://logachev.net/projects/#case-pora) · [скачать APK](https://github.com/pavel-logachev/pora/releases/latest)
 
 
 
