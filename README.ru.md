@@ -1,8 +1,8 @@
-<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Павел Логачев – архитектор ИИ-систем и цифровых продуктов: ИИ-агенты, сайты и 3D, боты TG и MAX, веб-сервисы и приложения · logachev.net"></picture></a>
+<a href="https://logachev.net/"><picture><source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.png"><img src="assets/profile-banner.png" alt="Павел Логачев – архитектор ИИ-систем и цифровых продуктов: ИИ-агенты, сайты, боты TG и MAX, веб-сервисы и приложения · logachev.net"></picture></a>
 
-[logachev.net](https://logachev.net/) · [Мой AI-сетап и MCP](https://logachev.net/setup/) · [Все 20 проектов и демо](https://logachev.net/projects/) · [Статьи на Хабре](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [English version](README.md)
+[logachev.net](https://logachev.net/) · [Мой AI-сетап и MCP](https://logachev.net/setup/) · [Все 21 проект и демо](https://logachev.net/projects/) · [Статьи на Хабре](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · [Telegram](https://t.me/pavel_logachev) · [English version](README.md)
 
-Архитектор ИИ-систем и цифровых продуктов. Проектирую и запускаю ИИ-агентов, сайты с 3D, ботов и Mini Apps для Telegram и MAX, веб-сервисы и приложения для Android, iOS и Windows – полный цикл от архитектуры до продакшена. В ИТ 20 лет: первые десять лет руками в инфраструктуре и ИБ, следующие десять – в крупных B2B-продажах, системной интеграции и закупках по 44-ФЗ и 223-ФЗ.
+Архитектор ИИ-систем и цифровых продуктов. Проектирую и запускаю ИИ-агентов, сайты, ботов и Mini Apps для Telegram и MAX, веб-сервисы и приложения для Android, iOS и Windows – полный цикл от архитектуры до продакшена. В ИТ 20 лет: первые десять лет руками в инфраструктуре и ИБ, следующие десять – в крупных B2B-продажах, системной интеграции и закупках по 44-ФЗ и 223-ФЗ.
 
 Работаю в собственном мультиагентном контуре разработки с разделением ролей моделей, общей памятью, живой браузерной приемкой и тысячами автопроверок – подробная архитектура и публичный read-only MCP-сервер профиля (`https://logachev.net/mcp`) открыты на **[logachev.net/setup/](https://logachev.net/setup/)**. Здесь открытые репозитории, релизы, CI и честные границы каждого решения.
 
@@ -87,7 +87,7 @@
 
 ## Сотрудничество и сертификаты
 
-Разрабатываю и запускаю продукты под ключ по договору ИП (ИИ-агенты, сайты и 3D-витрины, боты для Telegram и MAX, веб-сервисы и приложения), выстраиваю AI-контуры для команд, а также открыт к архитектурному консалтингу и ролям AI Architect / Head of AI. Цены, 20 живых проектов и концептов, архитектура AI-сетапа и публичный MCP – на **[logachev.net](https://logachev.net/)**.
+Разрабатываю и запускаю продукты под ключ по договору ИП (ИИ-агенты, сайты, боты и Mini Apps для Telegram и MAX, веб-сервисы и приложения), выстраиваю AI-контуры для команд, а также открыт к архитектурному консалтингу и ролям AI Architect / Head of AI. Цены, 21 проект и демо, архитектура AI-сетапа и публичный MCP – на **[logachev.net](https://logachev.net/)**.
 
 - **Публичный MCP (read-only):** `https://logachev.net/mcp` · [Архитектура и JSON-конфиг](https://logachev.net/setup/#mcp)
 - **Связаться:** [Telegram](https://t.me/pavel_logachev) · [pavel@logachev.net](mailto:pavel@logachev.net) · [Хабр](https://habr.com/ru/users/pavel-logachev/) · [LinkedIn](https://www.linkedin.com/in/pavel-logachev/) · Москва, удаленно по России и СНГ
