@@ -78,6 +78,7 @@ I work inside a dedicated multi-agent engineering workflow with role-separated m
 | Project | What it does | Stack / Status |
 | --- | --- | --- |
 | **[AI-Native CRM](https://logachev.net/journal/ai-native-crm-s-agentami/)** | Custom B2B command center with 15 MCP tools, human draft-approval queue, AES-256-GCM field encryption, Shift+P presentation mode, and live browser demo | FastAPI · PostgreSQL 16 · React 19 · closed source |
+| **[Agent Approval Gate](https://github.com/pavel-logachev/agent-approval-gate)** | Standalone 67-line SHA-256 human approval gate for AI-agent outbound drafts extracted from the CRM (11 tests) | Python · FastAPI · MIT |
 | **[5 Interactive 3D B2B Showcases](https://logachev.net/projects/)** | Fictional industrial concepts with procedural 19–32 KB Three.js / WebGL models and live calculators (gas turbine, RAL coatings, heavy-haul axle load, plate freezer, 3D euro-pallet) | Three.js · WebGL · live demos |
 | **[Stock Configurator](https://github.com/pavel-logachev/stock-configurator)** | Turns a Telegram request into a draft Excel server specification from distributor inventory; code checks SKUs and totals, engineer confirms | Python · FastAPI · PostgreSQL · AGPL-3.0 |
 | **[AI Proposal Builder](https://logachev.net/journal/kommercheskoe-predlozhenie-ii/)** | Builds DOCX and PDF commercial proposals from company templates; code calculates sums and VAT | Working build · closed source |
